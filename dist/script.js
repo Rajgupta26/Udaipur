@@ -101,7 +101,6 @@ updateCountdown();setInterval(updateCountdown,1000);
 (()=>{
  const button=document.querySelector('.sound-button');
  const audio=document.getElementById('wedding-audio');
- const clipEnd=120;
 
  function showMusicControl(){
   button.hidden=false;
@@ -114,22 +113,34 @@ updateCountdown();setInterval(updateCountdown,1000);
   button.setAttribute('aria-pressed',String(playing));
   button.setAttribute('aria-label',playing?'Pause wedding music':'Play wedding music');
  }
- function stopAtClipEnd(){
-  if(audio.currentTime>=clipEnd)audio.pause();
+ function stopAutoplayRetry(){
+  document.removeEventListener('click',retryAutoplay,true);
+  document.removeEventListener('keydown',retryAutoplay,true);
  }
- audio.addEventListener('timeupdate',stopAtClipEnd);
+
+ function retryAutoplay(event){
+  if(button.contains(event.target))return;
+  audio.play().catch(()=>{});
+ }
+
+ document.addEventListener('click',retryAutoplay,true);
+ document.addEventListener('keydown',retryAutoplay,true);
+ audio.addEventListener('playing',stopAutoplayRetry,{once:true});
  audio.addEventListener('play',()=>setPlaying(true));
  audio.addEventListener('pause',()=>setPlaying(false));
  audio.addEventListener('ended',()=>setPlaying(false));
 
  button.addEventListener('click',()=>{
+  stopAutoplayRetry();
   if(!audio.paused){
    audio.pause();
    return;
   }
-  if(audio.ended||audio.currentTime>=clipEnd)audio.currentTime=0;
+  if(audio.ended)audio.currentTime=0;
   audio.play().catch(()=>setPlaying(false));
  });
+
+ audio.play().catch(()=>{});
 })();
 (()=>{
  const links=[...document.querySelectorAll('.bottom-nav-link')];
