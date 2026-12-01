@@ -1,0 +1,1 @@
+{"name":"kenish-palak-wedding","version":"1.0.0","private":true,"description":"Royal Udaipur scroll-based wedding invitation","scripts":{"dev":"node server.cjs","start":"node server.cjs","check":"node --check dist/script.js"}}

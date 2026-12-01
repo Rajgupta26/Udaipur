@@ -1,0 +1,43 @@
+/* Visible, gentle automatic motion composes with the existing scroll transforms. */
+.procession-elephant{width:140px;height:108px;object-fit:contain;object-position:center bottom;transform-origin:50% 92%}
+@media(max-width:600px){.procession-elephant{width:100px;height:78px}}
+[data-breeze]{animation-duration:var(--breeze-duration,9s);animation-delay:var(--breeze-delay,0s);animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+[data-breeze=sway]{animation-name:ambient-sway;transform-origin:50% 85%}
+[data-breeze=float]{animation-name:ambient-float}
+[data-breeze=water]{animation-name:ambient-water;transform-origin:center bottom}
+[data-breeze=ripple]{animation-name:ambient-ripple}
+[data-breeze=mist]{animation-name:ambient-mist}
+[data-breeze=bird]{animation-name:ambient-bird;transform-origin:40% 72%}
+[data-breeze=peacock]{animation-name:ambient-peacock;transform-origin:40% 72%}
+[data-breeze=fabric]{animation-name:ambient-fabric;transform-origin:center 90%}
+[data-breeze=elephant]{animation-name:ambient-elephant;transform-origin:50% 92%}
+[data-breeze=ornament]{animation-name:ambient-bell;transform-box:view-box;transform-origin:0 0}
+[data-breeze=garland]{animation-name:ambient-garland;transform-origin:50% 0}
+[data-breeze=trunk]{animation-name:ambient-trunk;transform-box:view-box;transform-origin:1280px 580px}
+.garden-garlands{position:absolute;inset:0;pointer-events:none}
+.garden-garland{position:absolute;width:7.5%;object-fit:fill;margin-left:-3.75%;transform-origin:50% 0}
+.scene-footer>img{scale:1.025}
+.countdown>div:before{animation:ambient-countdown-ring 7s ease-in-out infinite;border-color:#d9ba7b66}
+.countdown>div:nth-child(2):before{animation-delay:-1.7s}.countdown>div:nth-child(3):before{animation-delay:-3.4s}.countdown>div:nth-child(4):before{animation-delay:-5.1s}
+.gift-border:before,.gift-border:after{animation:ambient-jewel 5.5s ease-in-out infinite;transform-origin:center}
+.gift-border:after{animation-delay:-2.7s}
+.ambient-paused [data-breeze],.ambient-paused .countdown>div:before,.ambient-hidden [data-breeze],.ambient-hidden .countdown>div:before,.ambient-paused .gift-border:before,.ambient-paused .gift-border:after,.ambient-hidden .gift-border:before,.ambient-hidden .gift-border:after{animation-play-state:paused!important}
+@keyframes ambient-sway{0%,100%{rotate:calc(var(--breeze-angle,1.5deg)*-1)}45%{rotate:var(--breeze-angle,1.5deg)}75%{rotate:calc(var(--breeze-angle,1.5deg)*-.25)}}
+@keyframes ambient-float{0%,100%{translate:0 2px;rotate:-2deg}45%{translate:0 -4px;rotate:3deg}75%{translate:0 -1px;rotate:.5deg}}
+@keyframes ambient-water{0%,100%{translate:-2.5px 1px}50%{translate:2.5px -1px}}
+@keyframes ambient-ripple{0%,100%{scale:.92 1;opacity:.4}50%{scale:1.07 1;opacity:.9}}
+@keyframes ambient-mist{0%,100%{translate:-14px 0;opacity:.10}50%{translate:18px -4px;opacity:.2}}
+@keyframes ambient-bird{0%,100%{translate:0 1.5px;rotate:-1deg}50%{translate:0 -1.8px;rotate:1.2deg}}
+@keyframes ambient-peacock{0%,100%{translate:0 1px;rotate:-1.5deg}50%{translate:0 -1px;rotate:1.8deg}}
+@keyframes ambient-fabric{0%,100%{translate:-1.5px 0;rotate:-.5deg}48%{translate:1.5px -.7px;rotate:.6deg}}
+@keyframes ambient-elephant{0%,100%{translate:0 1px;rotate:-.6deg}50%{translate:0 -1.5px;rotate:.8deg}}
+@keyframes ambient-shimmer{0%,100%{opacity:.5}50%{opacity:.95}}
+@keyframes ambient-garland{0%,100%{rotate:-6deg}40%{rotate:6deg}75%{rotate:-2deg}}
+@keyframes ambient-trunk{0%,100%{rotate:2deg}45%{rotate:-10deg}75%{rotate:-2deg}}
+@keyframes ambient-countdown-ring{0%,100%{rotate:-18deg;opacity:.5;scale:.98}50%{rotate:18deg;opacity:1;scale:1.04}}
+@keyframes ambient-jewel{0%,100%{translate:0 1px;rotate:-5deg;opacity:.55}50%{translate:0 -2px;rotate:5deg;opacity:1}}
+@keyframes ambient-bell{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.lotus,.footer-sprig,.floral-divider>svg,.timeline-event>svg{animation:none!important;rotate:none!important;translate:none!important;transform:none!important}
+.section-orbit{animation:none!important;rotate:none!important;translate:none!important;transform:translateX(-50%)!important}
+.countdown>div:before,.gift-border:before,.gift-border:after{animation:none!important;rotate:none!important;translate:none!important;scale:none!important;transform:none!important}
+@media(prefers-reduced-motion:reduce){[data-breeze],.countdown>div:before,.gift-border:before,.gift-border:after{animation:none!important;translate:none!important;rotate:none!important;scale:none!important}}

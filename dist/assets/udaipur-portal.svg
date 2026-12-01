@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1080" preserveAspectRatio="none" fill="none">
+<defs><pattern id="carving" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M16 2q16 14 0 28Q0 16 16 2Z M2 16h28" stroke="#b27f5c" stroke-width=".7"/></pattern></defs>
+<path fill="#e5bca2" fill-rule="evenodd" d="M0 0h720v1080H0ZM52 1080V293q0-95 108-111 6-51 70-41-2-55 62-52 14-45 68-54 54 9 68 54 64-3 62 52 64-10 70 41 108 16 108 111v787Z"/>
+<path d="M52 1080V293q0-95 108-111 6-51 70-41-2-55 62-52 14-45 68-54 54 9 68 54 64-3 62 52 64-10 70 41 108 16 108 111v787" stroke="#ac7b4f" stroke-width="2"/>
+<path d="M63 1080V295q0-89 108-103 6-49 70-40-2-52 60-50 13-42 59-51 46 9 59 51 62-2 60 50 64-9 70 40 108 14 108 103v785" stroke="#fff0d9" stroke-width="4"/>
+<path d="M10 1080V10h700v1070M24 1080V24h672v1056" stroke="#b18765" stroke-width="1.4"/>
+<path d="M35 305H4m31 14H4m712-14h-31m31 14h-31M35 840H4m31 14H4m712-14h-31m31 14h-31" stroke="#a67954" stroke-width="3"/>
+<path d="M28 38h145v110H28ZM547 38h145v110H547Z" fill="url(#carving)" opacity=".55"/>
+<g stroke="#f9e5cd" stroke-width="1.2"><path d="M40 340v480m-14-480v480m654-480v480m14-480v480"/><path d="M20 40h130M570 40h130"/></g>
+</svg>

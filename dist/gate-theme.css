@@ -1,0 +1,139 @@
+/* Palette drawn from the supplied palace gate: peach sandstone, ivory, brass, foliage. */
+:root{--paper:#fff5e9;--peach:#e9b9a1;--stone:#f0d2ba;--brass:#89602d;--ink:#384334;--body-ink:#674e40;--line:#b48759}
+body{background:#e7cdbb;color:var(--body-ink);overflow-x:clip}
+.invitation{background:var(--paper);border-color:#b4875940;box-shadow:0 0 90px #66432b18}
+h1,h2,h3,.opening-place,.person-name,.footer-names,.text-button,.sound-button{color:var(--ink)}
+.micro,.script,.ceremony-dates,.hero-crest,.opening-date,.floral-divider,.lotus,.back-top{color:var(--brass)}
+.intro-line,.subtle,.event-note{color:#795e4b}
+.fine-rule,.frame-copy .scroll-accent,.progress,.timeline-line>span{background:var(--brass)}
+::selection{background:#e7b59b;color:#3d352a}
+.opening-stage{background:radial-gradient(ellipse at 50% 34%,#fff9ee 25%,#f1d4bb)}
+.hero-crest:before,.hero-crest:after{border-color:#a67a4b;border-top-color:transparent;border-bottom-color:transparent}
+.opening-reveal h1>span{color:#986330}
+.framed .section-chapter{background:var(--paper);color:#89602d}
+.welcome,.families{background:radial-gradient(ellipse at 50% 45%,#fff8ee,#f7e4d1)}
+.countdown-section{background:linear-gradient(155deg,#48533d,#29372b);color:#fff3df;border-color:#bb925f;outline-color:#bb925f66}
+.countdown-section h2{color:#fff4e3}.countdown-section .micro{color:#edd1a4}
+.countdown-section .text-button{color:#fff2dd;border-color:#dab984}
+.countdown-section>.subtle,.countdown small{color:#eed5ad}
+.countdown>div{border-color:#d0a875;background:#fff1d505}
+.dress-code,.venue{background:linear-gradient(180deg,#fff5e9,#f3d5bf 55%,#fff5e9)}
+.timeline-section{background:#fbecde}
+.event-content{background:linear-gradient(135deg,#fff9ef,#f2d3bb);border-color:#b9895b66;box-shadow:0 7px 20px #78503908}
+.timeline-event[data-event=golden]{--event-accent:#a15c43}.timeline-event[data-event=henna],.timeline-event[data-event=music]{--event-accent:#a15c43}.timeline-event[data-event=wedding]{--event-accent:#a15c43}
+.timeline-event:before{border-color:#fbecde;background:#a57343}
+.timeline-section>.prose:first-of-type{color:#79542e}
+.travel-notes{border-color:#b9895b66;background:#fff5e966}
+.gifts{background:linear-gradient(#fff5e9,#f4d9c5)}
+.gift-border{border-color:#ac7a4f77;outline-color:#ac7a4f33;background:linear-gradient(#b48759,#b48759) left top/calc(var(--frame-draw,1)*100%) 1px no-repeat}
+.gift-border:before,.gift-border:after{background:#f7e4d2;color:#89602d}
+footer{background:linear-gradient(#f4d9c5,#edc6af)}
+.sound-button{width:48px;height:48px;padding:0;border-radius:50%;justify-content:center;line-height:1;background:#fff4e9ed;border-color:#b4875988;transition:background-color .3s,color .3s,border-color .3s,transform .2s}
+.sound-button[aria-pressed="true"]{background:#384334;color:#fff8ec;border-color:#b48759}
+.sound-button[aria-pressed="true"] span[aria-hidden="true"]{display:inline-block;animation:music-note-pulse 1.8s ease-in-out infinite}
+@keyframes music-note-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+.section-chapter{color:#795b3c}.hanging-blooms{border-color:#b4875955}
+a:focus-visible,button:focus-visible{outline-color:#8d5d30}
+@media(min-width:950px){body:before,body:after{color:#7c5d4499}}
+
+.celebrations-compact{padding:92px 44px 65px;background:linear-gradient(#fff5e9,#f4dfca)}
+.celebrations-compact h2{margin-bottom:16px}
+.celebrations-compact>.prose{margin-bottom:24px;color:#79542e;font-size:23px!important}
+.celebrations-compact .timeline{--axis:62px;display:block;max-width:370px;margin:36px auto 0;text-align:left}
+.celebrations-compact .timeline-line{display:block;left:var(--axis);top:43px;bottom:50px}
+.celebrations-compact .timeline-event{display:grid;grid-template-columns:44px minmax(0,1fr);gap:37px;align-items:start;min-height:155px;padding:0 0 52px}
+.celebrations-compact .timeline-event:last-child{min-height:0;padding-bottom:0}
+.celebrations-compact .timeline-event:before{display:block;top:39px;left:calc(var(--axis) - 4px)}
+.celebrations-compact .timeline-event>svg{width:46px;height:46px;margin:18px 0 0}
+.celebrations-compact .event-content{width:100%;max-width:245px;padding:18px 18px;border-radius:18px 18px 3px 3px;box-shadow:none}
+.celebrations-compact .event-content:before{left:18px;width:30px}
+.celebrations-compact .timeline-event h3{font-size:30px;margin:0 0 7px}
+.celebrations-compact .timeline-event .event-note{font-size:16px;line-height:1.4;padding:0;color:#795e4b}
+@media(max-width:600px){.celebrations-compact{padding:80px 30px 52px}.celebrations-compact .timeline{--axis:51px;max-width:320px}.celebrations-compact .timeline-event{grid-template-columns:34px minmax(0,1fr);gap:34px;min-height:150px;padding-bottom:50px}.celebrations-compact .timeline-event>svg{width:39px;height:39px;margin-top:22px}.celebrations-compact .event-content{padding:17px 15px}.celebrations-compact .timeline-event h3{font-size:27px}.celebrations-compact .timeline-event .event-note{font-size:15px}}
+
+/* Event names sit directly on the page along the scroll-drawn timeline. */
+.celebrations-compact .event-content{background:none;border:0;border-radius:0;box-shadow:none;padding:15px 0}
+.celebrations-compact .event-content:before{display:none}
+.celebrations-compact .celebration-subtitle{font-size:19px;line-height:1.3;font-style:italic;color:#89602d;margin:0 0 8px}
+@media(max-width:600px){.celebrations-compact .event-content{padding:14px 0}.celebrations-compact .timeline-event h3{font-size:26px}.celebrations-compact .celebration-subtitle{font-size:18px}}
+
+/* Scratch-to-reveal date card inside countdown section */
+.scratch-card{position:relative;z-index:2;width:min(100%,376px);height:clamp(94px,24vw,112px);margin:24px auto 34px;border-radius:10px;overflow:hidden;border:1px solid #d9b86c;box-shadow:0 12px 28px rgba(14,24,18,.34),inset 0 0 0 1px rgba(255,244,214,.28);user-select:none;-webkit-user-select:none;cursor:grab;background:linear-gradient(155deg,#fffaf0,#f4e3c8)}
+.scratch-card:active{cursor:grabbing}
+.scratch-card:focus-visible{outline:2px solid #f4d898;outline-offset:6px}
+.scratch-under{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:10px 14px;text-align:center;color:#2f3c2d}
+.scratch-under::before{content:'';position:absolute;inset:6px;border:1px solid rgba(180,135,89,.42);border-radius:6px;pointer-events:none}
+.scratch-date-eyebrow{font-family:'Jost',sans-serif;font-size:clamp(8px,2.2vw,9px);letter-spacing:2.2px;color:#89602d}
+.scratch-date-value{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(20px,5.3vw,30px);font-weight:600;line-height:1.15;color:#2e3d2d;letter-spacing:.2px;white-space:nowrap}
+.scratch-date-place{font-family:'Jost',sans-serif;font-size:clamp(8px,2.2vw,9px);letter-spacing:1.8px;color:#7a5b35}
+.scratch-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;transition:opacity .65s cubic-bezier(.4,0,.2,1)}
+.scratch-card.is-revealed{cursor:default;box-shadow:0 10px 30px rgba(223,190,125,.28),0 0 0 1px rgba(244,218,158,.55)}
+.scratch-card.is-revealed .scratch-canvas{opacity:0;pointer-events:none}
+.countdown-section .countdown-until{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:24px;letter-spacing:.4px;color:#f1d8aa;margin:28px 0 18px;max-height:48px;transition:opacity .7s ease .18s,transform .8s cubic-bezier(.22,1,.36,1) .18s,max-height .7s cubic-bezier(.22,1,.36,1) .08s,margin .7s cubic-bezier(.22,1,.36,1) .08s}
+.countdown-section .countdown{margin-top:0;max-height:180px;transition:opacity .75s ease .26s,transform .85s cubic-bezier(.22,1,.36,1) .26s,max-height .7s cubic-bezier(.22,1,.36,1) .1s,margin .7s cubic-bezier(.22,1,.36,1) .1s}
+.countdown-section:not(.dates-revealed) .countdown-until,.countdown-section:not(.dates-revealed) .countdown{opacity:0!important;max-height:0;margin-block:0;overflow:hidden;transform:translateY(18px)!important;pointer-events:none}
+@media(max-width:600px){.scratch-card{height:102px;margin:20px auto 24px}.countdown-section .countdown-until{font-size:21px;margin:22px 0 14px}}
+@media(prefers-reduced-motion:reduce){.scratch-canvas,.countdown-section .countdown-until,.countdown-section .countdown{transition:none}}
+
+/* ===== Venue ("Where we celebrate") — matched to invitation palette & typography ===== */
+.venue{background:linear-gradient(180deg,#fff5e9,#f3d5bf 55%,#fff5e9)!important;padding:96px 44px 80px}
+.venue-title-block{margin:0 0 28px}
+.venue-title-block h3{font-size:30px;margin:0 0 6px;color:var(--ink)}
+.venue-title-block .micro{margin:0;color:var(--brass)}
+.venue-frame{position:relative;max-width:580px;margin:0 auto 28px;border:1.5px solid var(--line);outline:1px solid #b4875944;outline-offset:6px;border-radius:10px;overflow:hidden;box-shadow:0 12px 28px rgba(102,67,43,.14);background:#f3dcc5}
+.venue-frame img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center 50%}
+.venue-actions{margin-bottom:10px}
+@media(max-width:600px){.venue{padding:84px 24px 68px}.venue-title-block h3{font-size:26px}.venue-frame{outline-offset:4px;border-radius:8px}}
+
+/* ===== Rajasthan Weather Section — matched to invitation palette & typography ===== */
+.weather-section{background:radial-gradient(ellipse at 50% 42%,#fff8ee,#f4ddc8);padding:96px 40px 88px}
+.weather-intro{max-width:460px;margin:0 auto 36px;color:var(--body-ink);font-style:italic}
+.weather-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:410px;margin:0 auto}
+.weather-card{background:linear-gradient(160deg,#fffaf2,#f6e4d0);border:1px solid #b4875977;outline:1px solid #b4875930;outline-offset:-6px;border-radius:10px;padding:30px 18px 26px;box-shadow:0 10px 24px rgba(102,67,43,.08);display:flex;flex-direction:column;align-items:center}
+.weather-icon{width:40px;height:40px;color:var(--brass);margin-bottom:14px}
+.weather-date{margin:0 0 10px;color:var(--brass);letter-spacing:2px}
+.weather-high{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(42px,8vw,50px);line-height:1;color:var(--ink);margin:0 0 10px;font-weight:400;font-variant-numeric:tabular-nums}
+.weather-low{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(28px,5.6vw,36px);line-height:1;color:var(--body-ink);margin:0 0 8px;font-weight:400;font-variant-numeric:tabular-nums}
+.weather-note{font-family:'Jost',sans-serif;font-size:9px;letter-spacing:2px;color:var(--brass);margin:0}
+@media(max-width:600px){.weather-section{padding:84px 24px 76px}.weather-grid{gap:14px;max-width:330px}.weather-card{padding:24px 12px 22px}}
+
+/* ===== Fixed Bottom Navigation Bar — matched to 760px invitation card width ===== */
+.bottom-nav{position:fixed;left:50%;bottom:0;width:min(100%,760px);z-index:35;background:linear-gradient(180deg,#a87d43 0%,#8f6631 100%);border-top:1px solid rgba(255,244,218,.35);border-inline:1px solid rgba(180,135,89,.4);box-shadow:0 -8px 26px rgba(66,42,20,.18);transform:translate(-50%,110%);opacity:0;transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .45s ease;padding-bottom:env(safe-area-inset-bottom,0px)}
+body.nav-ready .bottom-nav{transform:translate(-50%,0);opacity:1}
+.bottom-nav-inner{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:center;gap:2px;padding:7px 8px}
+.bottom-nav-link{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:7px 4px 6px;border-radius:6px;color:#fff6e6;text-decoration:none;transition:background .22s ease,color .22s ease}
+.bottom-nav-link svg{width:19px;height:19px;flex-shrink:0}
+.bottom-nav-link span{font-family:'Jost',sans-serif;font-size:9px;font-weight:400;letter-spacing:1px;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.bottom-nav-link:hover{background:rgba(56,67,52,.35)}
+.bottom-nav-link.is-active{background:#384334;color:#fff8ec;box-shadow:0 2px 8px rgba(24,30,22,.28)}
+.sound-button{bottom:78px!important;right:max(14px,calc((100vw - 760px)/2 + 14px))!important}
+footer{padding-bottom:135px!important}
+.footer-photo-frame{max-width:340px;margin:18px auto 28px;border:1.5px solid var(--line);outline:1px solid #b4875944;outline-offset:6px;border-radius:12px;overflow:hidden;box-shadow:0 14px 32px rgba(102,67,43,.18);background:#fff9f0}
+.footer-photo-frame img{display:block;width:100%;height:auto}
+@media(max-width:600px){.footer-photo-frame{max-width:290px;outline-offset:4px}}
+@media(max-width:600px){
+  .countdown-section{margin:16px 4%;padding:70px 14px 140px;min-height:520px}
+  .countdown{gap:clamp(8px,3vw,16px)}
+  .countdown>div{width:clamp(54px,16.5vw,66px);height:clamp(62px,18vw,72px);flex:0 0 auto}
+  .countdown span{font-size:clamp(24px,7vw,31px)}
+  .countdown small{font-size:clamp(11px,3vw,13px)}
+  .venue{padding:76px 18px 62px}
+  .weather-section{padding:76px 18px 66px}
+  .weather-grid{gap:12px;max-width:100%}
+  .weather-card{padding:22px 10px 20px}
+  .bottom-nav{border-inline:0}
+  .bottom-nav-inner{padding:5px 4px;gap:2px}
+  .bottom-nav-link{padding:6px 2px 5px;gap:3px}
+  .bottom-nav-link svg{width:17px;height:17px}
+  .bottom-nav-link span{font-size:clamp(7px,2vw,8.5px);letter-spacing:.35px}
+  .sound-button{bottom:68px!important;right:12px!important}
+  footer{padding-bottom:118px!important}
+}
+@media(max-width:340px){
+  .bottom-nav-inner{display:flex;overflow-x:auto;scrollbar-width:none;justify-content:flex-start}
+  .bottom-nav-inner::-webkit-scrollbar{display:none}
+  .bottom-nav-link{flex:0 0 52px}
+}
+@media(prefers-reduced-motion:reduce){.bottom-nav{transform:translate(-50%,0);opacity:1;transition:none}}
+
+.sound-button[hidden]{display:none}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" preserveAspectRatio="none" fill="none">
+<defs>
+  <linearGradient id="terrace-stone" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#fff9f0"/>
+    <stop offset="35%" stop-color="#f5e6d3"/>
+    <stop offset="75%" stop-color="#e9d0b8"/>
+    <stop offset="100%" stop-color="#d6b595"/>
+  </linearGradient>
+  <pattern id="balustrade-jaali" width="22" height="22" patternUnits="userSpaceOnUse">
+    <path d="M11 1 L21 11 L11 21 L1 11 Z" fill="none" stroke="#aa7e53" stroke-width="0.85" opacity="0.6"/>
+    <circle cx="11" cy="11" r="2.8" fill="#c7975e" opacity="0.55"/>
+  </pattern>
+</defs>
+
+<!-- Lower Courtyard Plinth -->
+<rect x="0" y="132" width="720" height="68" fill="url(#terrace-stone)"/>
+<path d="M0 132 L720 132" stroke="#a4774b" stroke-width="2.5"/>
+<path d="M0 139 L720 139" stroke="#ceaa7a" stroke-width="1.2"/>
+<path d="M0 176 L720 176" stroke="#966c42" stroke-width="1.8"/>
+
+<!-- Left Elephant Pedestal / Procession Terrace -->
+<path d="M-10 92 L245 92 L260 132 L-10 132 Z" fill="url(#terrace-stone)" stroke="#a4774b" stroke-width="1.8"/>
+<path d="M-10 95 L242 95" stroke="#fff5e4" stroke-width="2.2"/>
+<!-- Carved Moulding on Left Pedestal -->
+<rect x="10" y="100" width="230" height="26" fill="url(#balustrade-jaali)"/>
+<path d="M10 100 L240 100 M10 126 L240 126" stroke="#be9359" stroke-width="1"/>
+
+<!-- Right Elephant Pedestal / Procession Terrace -->
+<path d="M730 92 L475 92 L460 132 L730 132 Z" fill="url(#terrace-stone)" stroke="#a4774b" stroke-width="1.8"/>
+<path d="M730 95 L478 95" stroke="#fff5e4" stroke-width="2.2"/>
+<!-- Carved Moulding on Right Pedestal -->
+<rect x="480" y="100" width="230" height="26" fill="url(#balustrade-jaali)"/>
+<path d="M480 100 L710 100 M480 126 L710 126" stroke="#be9359" stroke-width="1"/>
+
+<!-- Center Balustrade Railing connecting the two terraces -->
+<path d="M245 92 L475 92 L460 132 L260 132 Z" fill="#f8eee1" stroke="#b4885a" stroke-width="1.4"/>
+<rect x="256" y="98" width="208" height="30" fill="url(#balustrade-jaali)"/>
+<path d="M256 98 L464 98 M256 128 L464 128" stroke="#a4774b" stroke-width="1.2"/>
+
+<!-- Decorative Lotus Centerpiece on Plinth -->
+<g transform="translate(360, 114)">
+  <circle r="16" fill="#e2c385" stroke="#996f3c" stroke-width="1"/>
+  <circle r="11" fill="#fdf5df" stroke="#b58d4e" stroke-width="0.8"/>
+  <path d="M0 -11 C3 -4 8 -4 11 0 C8 4 3 4 0 11 C-3 4 -8 4 -11 0 C-8 -4 -3 -4 0 -11 Z" fill="#b88a44" opacity="0.75"/>
+  <circle r="3.2" fill="#7a5223"/>
+</g>
+
+<!-- Floral Garlands / Toran Accents along Terrace Handrail -->
+<path d="M10 92 Q50 106 90 92 Q130 106 170 92 Q210 106 250 92 Q290 106 330 92 Q370 106 410 92 Q450 106 490 92 Q530 106 570 92 Q610 106 650 92 Q690 106 730 92" stroke="#dca03b" stroke-width="2.4" fill="none" stroke-dasharray="5,4" opacity="0.85"/>
+<path d="M10 93 Q50 107 90 93 Q130 107 170 93 Q210 107 250 93 Q290 107 330 93 Q370 107 410 93 Q450 107 490 93 Q530 107 570 93 Q610 107 650 93 Q690 107 730 93" stroke="#bf3c24" stroke-width="1.8" fill="none" stroke-dasharray="2,6" opacity="0.75"/>
+</svg>
