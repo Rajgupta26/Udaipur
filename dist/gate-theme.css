@@ -100,8 +100,8 @@ a:focus-visible,button:focus-visible{outline-color:#8d5d30}
 /* ===== Fixed Bottom Navigation Bar — matched to 760px invitation card width ===== */
 .bottom-nav{position:fixed;left:50%;bottom:0;width:min(100%,760px);z-index:35;background:linear-gradient(180deg,#a87d43 0%,#8f6631 100%);border-top:1px solid rgba(255,244,218,.35);border-inline:1px solid rgba(180,135,89,.4);box-shadow:0 -8px 26px rgba(66,42,20,.18);transform:translate(-50%,110%);opacity:0;transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .45s ease;padding-bottom:env(safe-area-inset-bottom,0px)}
 body.nav-ready .bottom-nav{transform:translate(-50%,0);opacity:1}
-.bottom-nav-inner{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:center;gap:2px;padding:7px 8px}
-.bottom-nav-link{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:7px 4px 6px;border-radius:6px;color:#fff6e6;text-decoration:none;transition:background .22s ease,color .22s ease}
+.bottom-nav-inner{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch;gap:2px;padding:7px 8px}
+.bottom-nav-link{min-width:0;min-height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:7px 4px 6px;border-radius:6px;color:#fff6e6;text-decoration:none;transition:background .22s ease,color .22s ease}
 .bottom-nav-link svg{width:19px;height:19px;flex-shrink:0}
 .bottom-nav-link span{font-family:'Jost',sans-serif;font-size:9px;font-weight:400;letter-spacing:1px;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .bottom-nav-link:hover{background:rgba(56,67,52,.35)}
@@ -128,11 +128,6 @@ footer{padding-bottom:135px!important}
   .bottom-nav-link span{font-size:clamp(7px,2vw,8.5px);letter-spacing:.35px}
   .sound-button{bottom:68px!important;right:12px!important}
   footer{padding-bottom:118px!important}
-}
-@media(max-width:340px){
-  .bottom-nav-inner{display:flex;overflow-x:auto;scrollbar-width:none;justify-content:flex-start}
-  .bottom-nav-inner::-webkit-scrollbar{display:none}
-  .bottom-nav-link{flex:0 0 52px}
 }
 @media(prefers-reduced-motion:reduce){.bottom-nav{transform:translate(-50%,0);opacity:1;transition:none}}
 

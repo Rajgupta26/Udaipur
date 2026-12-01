@@ -145,15 +145,22 @@ updateCountdown();setInterval(updateCountdown,1000);
 (()=>{
  const links=[...document.querySelectorAll('.bottom-nav-link')];
  if(!links.length)return;
- const targets=links.map(link=>({link,el:document.getElementById(link.dataset.nav)})).filter(item=>item.el);
+ const targets=links.map(link=>{
+  const anchor=document.getElementById(link.dataset.nav);
+  const section=anchor?.closest('footer')||anchor;
+  return {link,section};
+ }).filter(item=>item.section);
  function setActive(id){
   links.forEach(l=>l.classList.toggle('is-active',l.dataset.nav===id));
  }
  const navObserver=new IntersectionObserver(entries=>{
   const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio);
-  if(visible[0])setActive(visible[0].target.id);
+  if(visible[0]){
+   const active=targets.find(({section})=>section===visible[0].target);
+   setActive(active.link.dataset.nav);
+  }
  },{rootMargin:'-25% 0px -45% 0px',threshold:[0,.15,.4,.7]});
- targets.forEach(({el})=>navObserver.observe(el));
+ targets.forEach(({section})=>navObserver.observe(section));
  links.forEach(link=>link.addEventListener('click',()=>setActive(link.dataset.nav)));
 })();
 (()=>{
