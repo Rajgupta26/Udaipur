@@ -99,3 +99,6 @@ html.door-locked,body.door-locked{overflow:hidden!important;height:100svh!import
 .opening-reveal .highlight-date-pill::before,.opening-reveal .highlight-date-pill::after{content:"";position:absolute;top:50%;width:5px;height:5px;background:#a77d3d;transform:translateY(-50%) rotate(45deg)}
 .opening-reveal .highlight-date-pill::before{left:-4px}
 .opening-reveal .highlight-date-pill::after{right:-4px}
+
+.opening-reveal .hero-crest .hero-logo-img{position:absolute;top:50%;left:50%;width:168%;height:168%;max-width:none;transform:translate(-50%,-47%)}
+.opening-hashtag{margin:7px 0 0;color:#65461c;font:600 clamp(12px,3vw,15px)/1.25 'Jost',sans-serif;letter-spacing:.07em}
