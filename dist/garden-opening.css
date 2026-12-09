@@ -42,7 +42,7 @@ html.door-locked,body.door-locked{overflow:hidden!important;height:100svh!import
 .palace-doorway{position:absolute;inset:0;z-index:9;perspective:1400px;pointer-events:auto;cursor:pointer;--door-angle:0deg;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .door-tap-trigger{position:absolute;inset:0;width:100%;height:100%;z-index:11;padding:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;padding-bottom:clamp(44px,8svh,72px);outline:none}
 .door-tap-trigger:focus-visible .door-tap-pill{outline:2px solid #fff6dc;outline-offset:4px}
-.door-tap-pill{display:inline-flex;align-items:center;gap:10px;padding:10px 22px;border-radius:999px;background:rgba(48,30,18,.72);border:1px solid rgba(242,212,158,.65);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-family:'Jost',sans-serif;font-size:10.5px;letter-spacing:2.4px;color:#fff6e3;box-shadow:0 8px 24px rgba(24,12,6,.38);animation:door-pill-pulse 2.4s ease-in-out infinite;transition:opacity .3s ease,transform .35s ease}
+.door-tap-pill{display:inline-flex;align-items:center;gap:10px;padding:12px 26px;border-radius:999px;background:rgba(48,30,18,.92);border:1px solid rgba(242,212,158,.65);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-family:'Jost',sans-serif;font-size:clamp(16px,4.4vw,20px);font-weight:700;letter-spacing:.1em;color:#fff6e3;box-shadow:0 8px 24px rgba(24,12,6,.38);animation:door-pill-pulse 2.4s ease-in-out infinite;transition:opacity .3s ease,transform .35s ease}
 .door-tap-pill i{font-style:normal;font-size:12px;color:#ebd09a}
 .opening.door-opening .door-tap-pill{opacity:0;transform:translateY(10px);animation:none}
 .opening.door-opening .door-tap-trigger{pointer-events:none}
@@ -56,7 +56,6 @@ html.door-locked,body.door-locked{overflow:hidden!important;height:100svh!import
   .opening-reveal .hero-crest>span{font-size:48px}
   .opening-reveal .opening-date{font-size:18px}
   .opening-reveal .opening-place{font-size:21px}
-  .door-tap-pill{padding:9px 18px;font-size:9.5px;letter-spacing:2px}
 }
 @media(max-width:360px){
   .opening-reveal{top:18%;left:3.5%;right:3.5%}

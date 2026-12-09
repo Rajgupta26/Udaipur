@@ -140,7 +140,9 @@ updateCountdown();setInterval(updateCountdown,1000);
   audio.play().catch(()=>setPlaying(false));
  });
 
- audio.play().catch(()=>{});
+ setPlaying(!audio.paused);
+ if(audio.paused)audio.play().catch(()=>{});
+ else if(audio.readyState>=3)stopAutoplayRetry();
 })();
 (()=>{
  const links=[...document.querySelectorAll('.bottom-nav-link')];
