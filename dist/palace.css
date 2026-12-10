@@ -309,6 +309,13 @@
 .welcome-divider .couple-rule{display:block;width:1px;height:clamp(40px,6.5svh,58px);background:linear-gradient(to bottom,transparent,#ad7e2b 15%,#ad7e2b 85%,transparent)}
 .welcome-divider .couple-amp{font-family:'Great Vibes','Italianno',cursive;font-size:clamp(22px,4.8vw,32px);color:#a57524;line-height:1}
 
+@media(max-width:600px){
+  .welcome-couple-lockup{align-items:start}
+  .welcome-couple-parents{max-width:100%;white-space:normal;text-wrap:balance}
+  .welcome-parent-label{display:block;margin-bottom:2px}
+  .welcome-divider{margin-top:4px}
+}
+
 /* ===== Celebrations (Page 5) Timeline updates ===== */
 .celebration-dates{white-space:nowrap}
 .celebration-venue-tag{font-size:clamp(17px,3.8vw,21px)!important;line-height:1.35!important;font-weight:500;color:#584422!important;margin:4px auto 26px!important}
