@@ -326,6 +326,66 @@
 .weather-sub-heading{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(24px,5vw,32px);color:#323d2f;margin-bottom:6px;font-weight:400}
 .weather-sub-intro{max-width:460px;margin:0 auto clamp(20px,3.5svh,28px);color:var(--body-ink,#4e4034);font-style:italic;font-size:clamp(14px,3vw,17px)}
 
+/* Family acknowledgements in the closing section. */
+footer.centered{padding-top:clamp(42px,7vw,58px)}
+footer.centered .footer-sprig{margin-bottom:14px}
+footer.centered .footer-photo-frame{margin-top:14px;margin-bottom:20px}
+.footer-family{
+  max-width:480px;
+  margin:clamp(30px,6vw,42px) auto 22px;
+  color:#5a4231;
+  font:500 clamp(17px,3vw,19px)/1.35 'Cormorant Garamond',Georgia,serif;
+  text-align:center;
+}
+.footer-family .footer-family-heading{
+  margin:0 0 12px;
+  color:#775222;
+  font:600 11px/1.4 'Jost',sans-serif;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+.footer-family-parivar{
+  margin:0 0 15px;
+  color:#384334;
+  font-size:clamp(21px,4vw,27px);
+  font-weight:600;
+  line-height:1.18;
+  text-wrap:balance;
+}
+.footer-family-parivar span{
+  display:block;
+  margin-top:4px;
+  font-size:.78em;
+  font-style:italic;
+  font-weight:500;
+}
+.footer-family ul{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:5px 12px;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+.footer-family section + section{margin-top:24px}
+.footer-family section + section::before{
+  content:'';
+  display:block;
+  width:36px;
+  margin:0 auto 18px;
+  border-top:1px solid #af824b80;
+}
+.footer-family-group-name{
+  margin:20px 0 0;
+  color:#384334;
+  font-size:.95em;
+  font-style:italic;
+}
+@media(min-width:640px){
+  .footer-family .footer-blessing-names{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-family .footer-love-names{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.4fr)}
+}
+
 /* ===== Blessings Only Footer Styles ===== */
 .footer-blessings{margin:18px auto 12px;padding:8px 16px;max-width:480px;border-top:1px solid rgba(184,142,66,.35);text-align:center}
 .footer-blessings-line{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(15px,3.2vw,18px);font-style:italic;color:#6a5232;margin:0;line-height:1.4}
@@ -336,8 +396,8 @@ footer.centered{--footer-gutter:70px;padding-inline:var(--footer-gutter)}
 @media(max-width:600px){footer.centered{--footer-gutter:30px}}
 .footer-rsvp-copy{position:absolute;inset-inline:24%;top:58%;transform:translateY(-50%);color:#634725;font:600 clamp(14px,3.7vw,18px)/1.3 'Cormorant Garamond',Georgia,serif;text-wrap:balance}
 .footer-rsvp-copy p{margin:0}
-.footer-rsvp-contact{display:inline-block;margin:clamp(7px,2vw,16px) 0;color:inherit;font-weight:700;text-decoration:underline;text-decoration-color:#936a43;text-underline-offset:3px}
-.footer-rsvp-contact span{white-space:nowrap}
+.footer-rsvp-contact{display:inline-grid;justify-items:center;gap:2px;margin:clamp(7px,2vw,16px) 0;color:inherit;font-weight:700;text-decoration:none}
+.footer-rsvp-contact .footer-rsvp-number{white-space:nowrap;font:600 .88em/1.4 'Jost',sans-serif;font-variant-numeric:lining-nums tabular-nums;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#936a43}
 .footer-rsvp + .back-top{margin-top:4px}
 
 .framed .frame-copy .section-chapter{position:static;transform:none;max-width:100%;margin:24px auto 0}
