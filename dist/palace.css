@@ -311,6 +311,8 @@
 
 @media(max-width:600px){
   .welcome-couple-lockup{translate:-8px 0}
+  /* Offset half the extra parent line so both names share a baseline. */
+  .welcome-side:has(.welcome-bride-parents){translate:0 clamp(6.3px,1.56vw,8.7px)}
   .welcome-bride-parents{align-self:flex-start;width:max-content;min-width:100%}
 }
 
