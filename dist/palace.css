@@ -310,10 +310,7 @@
 .welcome-divider .couple-amp{font-family:'Great Vibes','Italianno',cursive;font-size:clamp(22px,4.8vw,32px);color:#a57524;line-height:1}
 
 @media(max-width:600px){
-  .welcome-couple-lockup{align-items:start}
-  .welcome-couple-parents{max-width:100%;white-space:normal;text-wrap:balance}
-  .welcome-parent-label{display:block;margin-bottom:2px}
-  .welcome-divider{margin-top:4px}
+  .welcome-bride-parents{align-self:flex-start;width:max-content;min-width:100%}
 }
 
 /* ===== Celebrations (Page 5) Timeline updates ===== */
@@ -354,7 +351,7 @@ footer.centered .footer-photo-frame{margin-top:14px;margin-bottom:20px}
 .footer-family-parivar{
   margin:0 0 15px;
   color:#384334;
-  font-size:clamp(21px,4vw,27px);
+  font-size:clamp(19px,3.65vw,24px);
   font-weight:600;
   line-height:1.18;
   text-wrap:balance;
@@ -362,7 +359,7 @@ footer.centered .footer-photo-frame{margin-top:14px;margin-bottom:20px}
 .footer-family-parivar span{
   display:block;
   margin-top:4px;
-  font-size:.78em;
+  font-size:clamp(16.38px,3.12vw,21.06px);
   font-style:italic;
   font-weight:500;
 }
