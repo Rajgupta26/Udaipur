@@ -310,6 +310,7 @@
 .welcome-divider .couple-amp{font-family:'Great Vibes','Italianno',cursive;font-size:clamp(22px,4.8vw,32px);color:#a57524;line-height:1}
 
 /* ===== Celebrations (Page 5) Timeline updates ===== */
+.celebration-dates{white-space:nowrap}
 .celebration-venue-tag{font-size:clamp(17px,3.8vw,21px)!important;line-height:1.35!important;font-weight:500;color:#584422!important;margin:4px auto 26px!important}
 .timeline-event .event-content{padding:clamp(16px,2.4svh,22px) clamp(16px,3.2vw,24px)!important;text-align:left!important}
 .timeline-event h3{font-family:'Cormorant Garamond',Georgia,serif!important;font-size:clamp(25px,4.4vw,34px)!important;line-height:1.15!important;margin:0 0 2px!important;color:#2e261f!important;font-weight:600!important}
@@ -337,5 +338,6 @@ footer.centered{--footer-gutter:70px;padding-inline:var(--footer-gutter)}
 .footer-rsvp-copy p{margin:0}
 .footer-rsvp-contact{display:inline-block;margin:clamp(7px,2vw,16px) 0;color:inherit;font-weight:700;text-decoration:underline;text-decoration-color:#936a43;text-underline-offset:3px}
 .footer-rsvp-contact span{white-space:nowrap}
+.footer-rsvp + .back-top{margin-top:4px}
 
 .framed .frame-copy .section-chapter{position:static;transform:none;max-width:100%;margin:24px auto 0}
