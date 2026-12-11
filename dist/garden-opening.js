@@ -14,7 +14,7 @@
      <path d="M108 1985V675Q105 610 165 547Q126 489 218 435Q190 365 328 324Q319 257 436 254Q440 212 576 167Q712 212 716 254Q833 257 824 324Q962 365 934 435Q1026 489 987 547Q1047 610 1044 675V1985Z" fill="black"/>
     </mask>
    </defs>
-   <image href="assets/palace-door.jpg" width="1152" height="2048" preserveAspectRatio="none" mask="url(#door-aperture)"/>
+   <image href="assets/palace-door-optimized.jpg" width="1152" height="2048" preserveAspectRatio="none" mask="url(#door-aperture)"/>
   </svg>
   <button class="door-tap-trigger" type="button" aria-label="Tap to open the palace doors and view Kenish and Palak's wedding invitation">
    <span class="door-tap-pill"><i>✧</i><span>TAP TO OPEN</span><i>✧</i></span>
@@ -22,7 +22,7 @@
  `;
 
  const garden=document.createElement('div');garden.className='royal-garden';garden.setAttribute('aria-hidden','true');
- garden.innerHTML='<img class="garden-art" src="assets/royal-garden-background.jpg" alt="" fetchpriority="high" decoding="async"><div class="garden-mist mist-one"></div><div class="garden-mist mist-two"></div><img class="garden-peacock" src="assets/garden-peacock.png" alt="" decoding="async"><div class="garden-pond"><span class="garden-ripple ripple-one"></span><span class="garden-ripple ripple-two"></span><img class="garden-swan garden-swan-left" src="assets/swimming-swan.png" alt="" decoding="async"><img class="garden-swan garden-swan-right" src="assets/swimming-swan.png" alt="" decoding="async"></div>';
+ garden.innerHTML='<img class="garden-art" src="assets/royal-garden-background-optimized.jpg" alt="" decoding="async"><div class="garden-mist mist-one"></div><div class="garden-mist mist-two"></div><img class="garden-peacock" src="assets/garden-peacock.png" alt="" decoding="async"><div class="garden-pond"><span class="garden-ripple ripple-one"></span><span class="garden-ripple ripple-two"></span><img class="garden-swan garden-swan-left" src="assets/swimming-swan.png" alt="" decoding="async"><img class="garden-swan garden-swan-right" src="assets/swimming-swan.png" alt="" decoding="async"></div>';
  const garlands=document.createElement('div');garlands.className='garden-garlands';
  const positions=[[5.5,18,9],[21,9,12],[37,3,8],[50,1.5,7],[63,3,8],[79,9,12],[94.5,18,9]];
  positions.forEach(([x,y,height])=>{const img=document.createElement('img');img.className='garden-garland';img.src='assets/garden-garland.png';img.alt='';img.decoding='async';img.style.left=x+'%';img.style.top=y+'%';img.style.height=height+'%';garlands.append(img);});

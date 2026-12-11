@@ -172,7 +172,7 @@ updateCountdown();setInterval(updateCountdown,1000);
   'assets/fiesta-people-outfits.jpg',
   'assets/attire-sangeet-couples.webp?v=20261129-11',
   'assets/attire-wellness-couples.webp?v=20261129-11',
-  matchMedia('(max-aspect-ratio: 3/5)').matches?'assets/wedding-art-tall-couple-fixed.png':'assets/wedding-art-couples.png',
+  matchMedia('(max-aspect-ratio: 3/5)').matches?'assets/wedding-art-tall-couple-fixed-optimized.jpg':'assets/wedding-art-couples-optimized.jpg',
   matchMedia('(max-aspect-ratio: 3/5)').matches?'assets/sangeet-bg.webp?v=20261129-11':'assets/sangeet-bg-wide.webp?v=20261129-11',
   matchMedia('(max-aspect-ratio: 3/5)').matches?'assets/wellness-bg.webp?v=20261129-11':'assets/wellness-bg-wide.webp?v=20261129-11'
  ];
