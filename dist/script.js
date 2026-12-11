@@ -147,23 +147,34 @@ updateCountdown();setInterval(updateCountdown,1000);
 (()=>{
  const links=[...document.querySelectorAll('.bottom-nav-link')];
  if(!links.length)return;
- const targets=links.map(link=>{
-  const anchor=document.getElementById(link.dataset.nav);
-  const section=anchor?.closest('footer')||anchor;
-  return {link,section};
- }).filter(item=>item.section);
- function setActive(id){
-  links.forEach(l=>l.classList.toggle('is-active',l.dataset.nav===id));
- }
- const navObserver=new IntersectionObserver(entries=>{
-  const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio);
-  if(visible[0]){
-   const active=targets.find(({section})=>section===visible[0].target);
-   setActive(active.link.dataset.nav);
+ const targets=links.map(link=>({
+  link,
+  section:document.getElementById(link.dataset.nav)
+ })).filter(({section})=>section);
+ if(!targets.length)return;
+
+ let frame=0;
+ function updateActive(){
+  frame=0;
+  const readingLine=window.innerHeight*.45;
+  let current=targets[0].link;
+  for(const {link,section} of targets){
+   if(section.getBoundingClientRect().top<=readingLine)current=link;
   }
- },{rootMargin:'-25% 0px -45% 0px',threshold:[0,.15,.4,.7]});
- targets.forEach(({section})=>navObserver.observe(section));
- links.forEach(link=>link.addEventListener('click',()=>setActive(link.dataset.nav)));
+  for(const link of links){
+   const active=link===current;
+   link.classList.toggle('is-active',active);
+   if(active)link.setAttribute('aria-current','location');
+   else link.removeAttribute('aria-current');
+  }
+ }
+ function scheduleUpdate(){
+  if(!frame)frame=requestAnimationFrame(updateActive);
+ }
+ window.addEventListener('scroll',scheduleUpdate,{passive:true});
+ window.addEventListener('resize',scheduleUpdate);
+ window.addEventListener('load',scheduleUpdate,{once:true});
+ updateActive();
 })();
 (()=>{
  const cardPages=['fiesta.html','sangeet.html','wellness.html','wedding.html'];
