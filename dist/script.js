@@ -161,6 +161,9 @@ updateCountdown();setInterval(updateCountdown,1000);
   for(const {link,section} of targets){
    if(section.getBoundingClientRect().top<=readingLine)current=link;
   }
+  setActive(current);
+ }
+ function setActive(current){
   for(const link of links){
    const active=link===current;
    link.classList.toggle('is-active',active);
@@ -170,6 +173,16 @@ updateCountdown();setInterval(updateCountdown,1000);
  }
  function scheduleUpdate(){
   if(!frame)frame=requestAnimationFrame(updateActive);
+ }
+ for(const {link,section} of targets){
+  link.addEventListener('click',event=>{
+   if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+   event.preventDefault();
+   if(location.hash!==link.hash)history.pushState(null,'',link.hash);
+   section.scrollIntoView({behavior:'instant',block:'start'});
+   setActive(link);
+   scheduleUpdate();
+  });
  }
  window.addEventListener('scroll',scheduleUpdate,{passive:true});
  window.addEventListener('resize',scheduleUpdate);
